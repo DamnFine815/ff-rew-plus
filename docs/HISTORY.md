@@ -3,7 +3,7 @@
 The V-series, P-series and packaged semantic versions are separate namespaces.
 For example, historical **V083** is not the later **P83** fault-capture round.
 Old research work orders and NO-GO statements describe their historical state;
-they are not instructions to restart that work after final 2.0.0.
+they are not instructions to restart that work after the final native implementation.
 
 ## Early development through V135 / P0–P73
 
@@ -80,11 +80,11 @@ delay and a mixed first-disc experience. STOP/restart let the transaction
 complete. The worker already started at the top of the supplied autostart
 before WiFi and background NFS; those jobs did not explain the ordering flaw.
 
-## Final 2.0.0
+## Final native implementation
 
-2.0.0 replaces the late heap/GUI transaction with pre-exec code changes. It
+The final native implementation replaces the late heap/GUI transaction with pre-exec code changes. It
 patches the default creators, twelve fast-copy calls, and direct ordinal
 display routing. No GOLD intermediate profile or runtime GUI alias transaction
 is required. The core carrier is a single freestanding native ARM executable.
 
-2.0.0 was designated final on 2026-11-28. This repository preserves the implementation and technical documentation. Keep existing autostart jobs and remove only obsolete FF/REW+ invocation lines when migrating.
+The native implementation was finalized on 2026-11-28. This repository preserves the implementation and technical documentation. Keep existing autostart jobs and remove only obsolete FF/REW+ invocation lines when migrating.

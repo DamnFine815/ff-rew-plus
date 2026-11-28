@@ -1,6 +1,6 @@
 # Standalone reference only
 
-This source-only example retains the known 2.0.0 carrier launch behavior for reproduction and host testing. No standalone installation release is distributed here.
+This source-only example retains the known native carrier launch behavior for reproduction and host testing. No standalone installation release is distributed here.
 
 Run `tools/build_example.py` on a current compatible overlay init file. It
 produces two files: `ff_rew_plus/ff_rew_plus` and the adapted

@@ -23,7 +23,7 @@ def build(output, allow_modified=False):
     binary, symbols = executable(source)
     digest = hashlib.sha256(binary).hexdigest()
     if not allow_modified and digest != FROZEN_SHA:
-        raise ValueError('Build differs from frozen 2.0.0; inspect changes or use --allow-modified')
+        raise ValueError('Build differs from the reference FF/REW+ executable; inspect changes or use --allow-modified')
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
     (output/'ff_rew_plus').write_bytes(binary)

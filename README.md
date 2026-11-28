@@ -2,15 +2,15 @@
 
 **Faster fast-forward and rewind for the OPPO UDP-203.**
 
-FF/REW+ 2.0.0 replaces the player's five stock 2×/4×/8×/16×/32× trick-play stages with faster native speed presets. The original rate records are retained and the on-screen display continues to show stages 1–5.
+FF/REW+ replaces the player's five stock 2×/4×/8×/16×/32× trick-play stages with faster native speed presets. The original rate records are retained and the on-screen display continues to show stages 1–5.
 
-| OSD stage | Fast-forward | Rewind |
-|---:|---:|---:|
-| 1 | 16× | 16× |
-| 2 | 32× | 32× |
-| 3 | 64× | 64× |
-| 4 | 120× | 120× |
-| 5 | 192× | 128× |
+| OSD stage | Stock FF | FF/REW+ FF | Stock REW | FF/REW+ REW |
+|---:|---:|---:|---:|---:|
+| 1 | 2× | **16×** | 2× | **16×** |
+| 2 | 4× | **32×** | 4× | **32×** |
+| 3 | 8× | **64×** | 8× | **64×** |
+| 4 | 16× | **120×** | 16× | **120×** |
+| 5 | 32× | **192×** | 32× | **128×** |
 
 ## Features
 
@@ -36,6 +36,10 @@ python3 tools/check.py
 python3 tools/export_c.py
 ```
 
-No complete firmware image is needed. The generated 2.0.0 executable is 16,996 bytes, SHA-256 `53a490cf365419d392ad7e077aad3e9ac6a31704b8697cc2058fef20a42e6667`.
+No complete firmware image is needed. The generated executable is 16,996 bytes, SHA-256 `53a490cf365419d392ad7e077aad3e9ac6a31704b8697cc2058fef20a42e6667`.
 
 This is a source and documentation repository; no prebuilt binaries or standalone installation releases are provided.
+
+## License
+
+[MIT License](LICENSE) for original project code and documentation. See [NOTICE](NOTICE.md) for firmware-derived material.

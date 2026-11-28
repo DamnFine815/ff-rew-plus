@@ -1,4 +1,4 @@
-"""Readable derivation of the frozen 2.0.0 code patches and word guards.
+"""Readable derivation of the frozen FF/REW+ code patches and word guards.
 
 The input is a small original-code excerpt fixture, never a complete player ELF.
 Both five-code immediate sequences and display routing must change together.

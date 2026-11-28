@@ -1,4 +1,4 @@
-# Building and reproducing 2.0.0
+# Building and reproducing FF/REW+
 
 ## Requirements
 
@@ -29,7 +29,7 @@ python3 tools/export_c.py
 word guards, helper call sites and linked native symbols. `export_c.py` turns
 that contract into `include/ffrew_ru65_patch.h` for another native loader.
 
-The normal build refuses an output different from the frozen 2.0.0 SHA-256.
+The normal build refuses an output different from the reference SHA-256.
 For an intentional source modification, use `--allow-modified`, inspect the
 new contract and adapt the checks and display mapping together. The option
 does not turn a changed executable into the frozen final version.

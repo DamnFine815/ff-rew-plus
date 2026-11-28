@@ -1,6 +1,6 @@
 # Evidence and reproducibility
 
-The 2.0.0 source snapshot was verified on 2026-11-28. The same 16,996-byte payload was freshly rebuilt using libLLVM 19, matching
+The source snapshot was verified on 2026-11-28. The same 16,996-byte payload was freshly rebuilt using libLLVM 19, matching
 SHA-256 `53a490cf365419d392ad7e077aad3e9ac6a31704b8697cc2058fef20a42e6667`.
 This is a packaging/build portability change, not a new runtime patch version.
 

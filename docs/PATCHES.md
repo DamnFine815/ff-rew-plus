@@ -1,4 +1,4 @@
-# Complete 2.0.0 patch list
+# Complete FF/REW+ patch list
 
 All addresses are original-player virtual addresses. Original and replacement
 bytes are machine-readable in `build/contract.json`, derived by `src/patches.py`.

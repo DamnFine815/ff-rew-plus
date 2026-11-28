@@ -20,7 +20,7 @@ could suspend completion if playback started midway. A final ACTIVE status
 did not prove the first disc saw the final profile. Starting that same worker
 earlier did not remove the race.
 
-2.0.0 changes the functions that create/copy the fast profiles before any user
+FF/REW+ changes the functions that create/copy the fast profiles before any user
 instruction of the newly exec'd player or its dynamic loader runs. It never
 needs to find initialized heap pointers or capture the current GUI language.
 
@@ -48,7 +48,7 @@ remote keys or install a polling worker.
 
 ## Shared creator and bounded copy helper
 
-| Address | Function in 2.0.0 |
+| Address | Function in FF/REW+ |
 |---|---|
 | `0x0014E990` | Original FF creator entry; now branches to the shared creator |
 | `0x0014E994` | `copy_five`, inside the vacated FF creator body |
@@ -80,7 +80,7 @@ early analysis note. The implementation uses the correct decimal/hex address.
 ## OSD routing
 
 Four Thumb paths are changed: FF_TEXT, REW_TEXT, FF_GUI and REW_GUI. The
-dispatch structure originates in P89, but 2.0.0 addresses the original ordinal
+dispatch structure originates in P89, but FF/REW+ addresses the original ordinal
 slots directly instead of permuting runtime GUI pointers. The text table base
 is `0x01A55CD4`; groups A/B use IDs 1018–1022 / 1024–1028, twelve languages.
 The supplied bounded interpreter checks all 240 route/language/stage cases.
@@ -93,7 +93,7 @@ by memcpy fallback but do not gain an independently verified OSD contract.
 ## Status and command boundary
 
 `ff_rew_plus run` starts the player; no argument also selects run. The exact
-2.0.0 carrier always starts the fixed original path with no player arguments.
+native carrier always starts the fixed original path with no player arguments.
 It is not a general executable wrapper. `ff_rew_plus status` performs a
 read-only /proc scan and compares code plus twelve arrays and a stable header.
 
@@ -106,4 +106,4 @@ read-only /proc scan and compares code plus twelve arrays and a stable header.
 | NOT_READY | Unique supported executable/readable memory not established |
 | SKIPPED | Early guard rejected; no writes in that rejected transaction |
 
-The legacy shell `apply`/`boot` API is not the 2.0.0 command interface.
+The legacy shell `apply`/`boot` API is not the current command interface.
