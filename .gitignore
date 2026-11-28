@@ -1,0 +1,10 @@
+build/
+__pycache__/
+*.pyc
+*.elf
+*.bin
+*.zip
+*.tar.gz
+*.so
+*.ko
+.DS_Store

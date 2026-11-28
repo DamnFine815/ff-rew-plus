@@ -1,0 +1,134 @@
+[
+  {
+    "address": 32768,
+    "size": 52
+  },
+  {
+    "address": 1370512,
+    "size": 92
+  },
+  {
+    "address": 1373036,
+    "size": 4
+  },
+  {
+    "address": 1373128,
+    "size": 4
+  },
+  {
+    "address": 1373348,
+    "size": 8
+  },
+  {
+    "address": 1373448,
+    "size": 4
+  },
+  {
+    "address": 1373656,
+    "size": 4
+  },
+  {
+    "address": 1373752,
+    "size": 8
+  },
+  {
+    "address": 1373988,
+    "size": 8
+  },
+  {
+    "address": 1374088,
+    "size": 4
+  },
+  {
+    "address": 1374316,
+    "size": 4
+  },
+  {
+    "address": 1374432,
+    "size": 4
+  },
+  {
+    "address": 1374692,
+    "size": 8
+  },
+  {
+    "address": 1374816,
+    "size": 4
+  },
+  {
+    "address": 9420864,
+    "size": 8
+  },
+  {
+    "address": 9421366,
+    "size": 222
+  },
+  {
+    "address": 9421624,
+    "size": 8
+  },
+  {
+    "address": 9421680,
+    "size": 110
+  },
+  {
+    "address": 9422312,
+    "size": 8
+  },
+  {
+    "address": 9752328,
+    "size": 148
+  },
+  {
+    "address": 9752580,
+    "size": 90
+  },
+  {
+    "address": 9753092,
+    "size": 8
+  },
+  {
+    "address": 13097808,
+    "size": 248
+  },
+  {
+    "address": 18738172,
+    "size": 160
+  },
+  {
+    "address": 18738396,
+    "size": 64
+  },
+  {
+    "address": 18738524,
+    "size": 224
+  },
+  {
+    "address": 18738812,
+    "size": 64
+  },
+  {
+    "address": 18738940,
+    "size": 64
+  },
+  {
+    "address": 18739324,
+    "size": 160
+  },
+  {
+    "address": 18739548,
+    "size": 64
+  },
+  {
+    "address": 18739676,
+    "size": 224
+  },
+  {
+    "address": 18739964,
+    "size": 64
+  },
+  {
+    "address": 18740092,
+    "size": 64
+  }
+]
